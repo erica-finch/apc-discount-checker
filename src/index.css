@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NOSM University Library Design System */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 29% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 29% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 29% 20%;
+
+    /* NOSM Navy Blue */
+    --primary: 210 100% 20%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 14% 95%;
+    --secondary-foreground: 210 29% 20%;
+
+    --muted: 210 14% 95%;
+    --muted-foreground: 210 11% 45%;
+
+    /* NOSM Gold Accent */
+    --accent: 40 70% 50%;
+    --accent-foreground: 210 29% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 210 100% 20%;
+
+    --radius: 0.25rem;
+
+    --sidebar-background: 210 100% 15%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 40 70% 50%;
+    --sidebar-primary-foreground: 210 29% 15%;
+    --sidebar-accent: 210 100% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 210 50% 30%;
+    --sidebar-ring: 40 70% 50%;
+
+    /* NOSM Brand Colors */
+    --nosm-primary: 210 100% 20%;
+    --nosm-secondary: 210 50% 12%;
+    --nosm-gold: 40 70% 50%;
+    --nosm-teal: 186 100% 30%;
+  }
+
+  .dark {
+    --background: 210 29% 10%;
+    --foreground: 210 14% 95%;
+
+    --card: 210 29% 12%;
+    --card-foreground: 210 14% 95%;
+
+    --popover: 210 29% 12%;
+    --popover-foreground: 210 14% 95%;
+
+    --primary: 40 70% 50%;
+    --primary-foreground: 210 29% 10%;
+
+    --secondary: 210 29% 18%;
+    --secondary-foreground: 210 14% 95%;
+
+    --muted: 210 29% 18%;
+    --muted-foreground: 210 14% 65%;
+
+    --accent: 186 100% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 29% 22%;
+    --input: 210 29% 22%;
+    --ring: 40 70% 50%;
+
+    --sidebar-background: 210 29% 8%;
+    --sidebar-foreground: 210 14% 95%;
+    --sidebar-primary: 40 70% 50%;
+    --sidebar-primary-foreground: 210 29% 10%;
+    --sidebar-accent: 210 29% 15%;
+    --sidebar-accent-foreground: 210 14% 95%;
+    --sidebar-border: 210 29% 18%;
+    --sidebar-ring: 40 70% 50%;
+
+    /* NOSM Brand Colors for dark mode */
+    --nosm-primary: 210 100% 20%;
+    --nosm-secondary: 210 50% 12%;
+    --nosm-gold: 40 70% 50%;
+    --nosm-teal: 186 100% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Open Sans', sans-serif;
+  }
+}
